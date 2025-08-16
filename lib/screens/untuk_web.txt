@@ -1,27 +1,27 @@
 @override
   Widget build(BuildContext context) {
-    const double originalWidth = 2940;
-    const double originalHeight = 1360;
+    const double originalWidth = 1912;
+    const double originalHeight = 885;
 
     final List<Map<String, double>> markerPositions = [
-      {"left": 1380, "top": 830}, // btn1
-      {"left": 1490, "top": 815}, // btn2
-      {"left": 1530, "top": 820}, // gtw1
-      {"left": 1580, "top": 780}, // btn3
-      {"left": 1620, "top": 680}, // btn4
-      {"left": 1595, "top": 520}, // btn5
-      {"left": 1565, "top": 390}, // btn6
-      {"left": 1535, "top": 290}, // btn7
-      {"left": 1435, "top": 290}, // btn8
-      {"left": 1420, "top": 350}, // gtw2
-      {"left": 1420, "top": 400}, // btn9
-      {"left": 1390, "top": 517}, // btn10
-      {"left": 1299, "top": 517}, // btn11
-      {"left": 1535, "top": 612}, // btn12
-      {"left": 1375, "top": 612}, // btn13
-      {"left": 1275, "top": 612}, // btn14
-      {"left": 1525, "top": 390}, // btn15
-      {"left": 1495, "top": 460}, // btn16
+      {"left": 870, "top": 780}, // btn1
+      {"left": 1008, "top": 780}, // btn2
+      {"left": 1050, "top": 780}, // gtw1
+      {"left": 1130, "top": 740}, // btn3
+      {"left": 1180, "top": 595}, // btn4
+      {"left": 1175, "top": 385}, // btn5
+      {"left": 1130, "top": 245}, // btn6
+      {"left": 1080, "top": 115}, // btn7
+      {"left": 950, "top": 115}, // btn8
+      {"left": 935, "top": 160}, // gtw2
+      {"left": 935, "top": 210}, // btn9
+      {"left": 870, "top": 380}, // btn10
+      {"left": 780, "top": 380}, // btn11
+      {"left": 1090, "top": 510}, // btn12
+      {"left": 870, "top": 510}, // btn13
+      {"left": 745, "top": 510}, // btn14
+      {"left": 1080, "top": 245}, // btn15
+      {"left": 960, "top": 295}, // btn16
     ];
 
     return Scaffold(
@@ -63,7 +63,7 @@
                 children: [
                   Positioned.fill(
                     child: Image.asset(
-                      'image/sanur.png',
+                      'image/sanurnew.png',
                       fit: BoxFit.fill,
                     ),
                   ),
@@ -87,7 +87,7 @@
                               : (index == 2 || index == 9)
                                   ? Colors.purple
                                   : Colors.green,
-                          size: 17,
+                          size: 15,
                         ),
                       ),
                     );

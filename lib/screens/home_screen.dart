@@ -308,28 +308,28 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    const double originalWidth = 535;
-    const double originalHeight = 1009;
+    const double originalWidth = 1912;
+    const double originalHeight = 885;
 
     final List<Map<String, double>> markerPositions = [
-      {"left": 210, "top": 630}, // btn1
-      {"left": 315, "top": 620}, // btn2
-      {"left": 345, "top": 620}, // gtw1
-      {"left": 420, "top": 585}, // btn3
-      {"left": 445, "top": 485}, // btn4
-      {"left": 445, "top": 325}, // btn5
-      {"left": 410, "top": 225}, // btn6
-      {"left": 380, "top": 135}, // btn7
-      {"left": 270, "top": 135}, // btn8
-      {"left": 260, "top": 165}, // gtw2
-      {"left": 257, "top": 200}, // btn9
-      {"left": 277, "top": 270}, // btn10
-      {"left": 210, "top": 330}, // btn11
-      {"left": 1535, "top": 330}, // btn12
-      {"left": 1375, "top": 612}, // btn13
-      {"left": 1275, "top": 612}, // btn14
-      {"left": 1525, "top": 390}, // btn15
-      {"left": 1495, "top": 460}, // btn16
+      {"left": 870, "top": 780}, // btn1
+      {"left": 1008, "top": 780}, // btn2
+      {"left": 1050, "top": 780}, // gtw1
+      {"left": 1130, "top": 740}, // btn3
+      {"left": 1180, "top": 595}, // btn4
+      {"left": 1175, "top": 385}, // btn5
+      {"left": 1130, "top": 245}, // btn6
+      {"left": 1080, "top": 115}, // btn7
+      {"left": 950, "top": 115}, // btn8
+      {"left": 935, "top": 160}, // gtw2
+      {"left": 935, "top": 210}, // btn9
+      {"left": 870, "top": 380}, // btn10
+      {"left": 780, "top": 380}, // btn11
+      {"left": 1090, "top": 510}, // btn12
+      {"left": 870, "top": 510}, // btn13
+      {"left": 745, "top": 510}, // btn14
+      {"left": 1080, "top": 245}, // btn15
+      {"left": 960, "top": 295}, // btn16
     ];
 
     return Scaffold(
@@ -371,7 +371,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 children: [
                   Positioned.fill(
                     child: Image.asset(
-                      'image/sanur1.png',
+                      'image/sanur.png',
                       fit: BoxFit.fill,
                     ),
                   ),
@@ -395,7 +395,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               : (index == 2 || index == 9)
                                   ? Colors.purple
                                   : Colors.green,
-                          size: 17,
+                          size: 15,
                         ),
                       ),
                     );
